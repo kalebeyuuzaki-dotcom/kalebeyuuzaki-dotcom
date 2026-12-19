@@ -5,11 +5,11 @@
 **Desenvolvedor Back-end .NET · ASP.NET Core · SQL Server · MVC · SOLID**  
 Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN — Brasil 🇧🇷
 
-<div />
-
 [![LinkedIn](https://shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hilton-camara-developer)
 [![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom?tab=repositories)
 ![Aberto a Oportunidades](https://shields.io/badge/ABERTO%20A%20OPORTUNIDADES-2EA043?style=for-the-badge)
+
+</div>
 
 ---
 
