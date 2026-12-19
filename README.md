@@ -13,7 +13,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 
 </div>
 
-### 🧑‍💻 Sobre mim
+# 🧑‍💻 Sobre mim
 
 * 🔭 Construindo a **Calculadora RTC DOTNET**, um motor de cálculo em C# baseado no repositório oficial da Receita Federal
 * 📚 Estudando o novo regime da reforma tributária, testes unitários com xUNit e API RESTFul 
