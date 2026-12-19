@@ -7,8 +7,8 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 
 <br/>
 
-[![LinkedIn](https://shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/hilton-camara-developer)
-[![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom)
+[![LinkedIn](https://shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hilton-camara-developer)
+[![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom?tab=repositories)
 ![Aberto a Oportunidades](https://shields.io/badge/ABERTO%20A%20OPORTUNIDADES-2EA043?style=for-the-badge)
 
 </div>
@@ -20,7 +20,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 * 🔭 Construindo a **Calculadora RTC DOTNET**, um motor de cálculo em C# baseado no repositório oficial da Receita Federal
 * 📚 Estudando o novo regime da reforma tributária, testes unitários com xUNit e API RESTFul 
 * 🎯 Aberto a estágio e vagas júnior Full Stack ou Back-End
-* 💬 Contato pelo [LinkedIn](https://linkedin.com/hilton-camara-developer)
+* 💬 Contato pelo [LinkedIn](https://linkedin.com/in/hilton-camara-developer)
 
 <br/>
 
@@ -40,3 +40,25 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 ![HTML5](https://shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🌱 Estudando agora
+
+![Testes Unitários](/badge/TESTES%20UNITÁRIOS-2EA043?style=for-the-badge)
+![xUnit](/badge/XUNIT-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![API RESTful](/badge/API%20RESTFUL-007ACC?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![Reforma Tributária](/badge/REFORMA%20TRIBUTÁRIA-009C3B?style=for-the-badge)
+
+<br/>
+
+### 🚀 O que estou construindo
+
+⚡ **[Calculadora RTC](https://github.com)** · ![status](/badge/status-em%20desenvolvimento-orange?style=flat)  
+Projeto em **C# e .NET** inspirado na Calculadora da Reforma Tributária da Receita Federal, aplicando regras de cálculo de Imposto Seletivo (IS), CBS e IBS em memória, com foco em arquitetura limpa, precisão decimal e testes unitários.
+
+---
+
+<div align="center">
+
+*Construindo software confiável, um commit por vez.*
+
+</div>
