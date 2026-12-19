@@ -5,13 +5,15 @@
 **Desenvolvedor Back-end .NET · ASP.NET Core · SQL Server · MVC · SOLID**  
 Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN — Brasil 🇧🇷
 
-<br/>
+<div />
 
 [![LinkedIn](https://shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hilton-camara-developer)
 [![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom?tab=repositories)
 ![Aberto a Oportunidades](https://shields.io/badge/ABERTO%20A%20OPORTUNIDADES-2EA043?style=for-the-badge)
 
-<br />
+</div>
+
+---
 
 ### 🧑‍💻 Sobre mim
 
@@ -20,7 +22,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 * 🎯 Aberto a estágio e vagas júnior Full Stack ou Back-End
 * 💬 Contato pelo [LinkedIn](https://linkedin.com/in/hilton-camara-developer)
 
-<br />
+---
 
 ### Tecnologias que uso hoje
 
@@ -39,6 +41,8 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 ![CSS3](https://shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+---
+
 ### Estudando agora
 
 ![Testes Unitários](https://shields.io/badge/TESTES%20UNITÁRIOS-2EA043?style=for-the-badge)
@@ -46,7 +50,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 ![API RESTful](https://shields.io/badge/API%20RESTFUL-007ACC?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Reforma Tributária](https://shields.io/badge/REFORMA%20TRIBUTÁRIA-009C3B?style=for-the-badge)
 
-<br />
+---
 
 ### O que estou construindo
 
