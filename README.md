@@ -2,7 +2,7 @@
 
 # Olá 👋, eu sou o Hilton Câmara
 
-**Desenvolvedor Back-end .NET · ASP.NET Core · SQL Server · MVC · SOLID**  
+**Desenvolvedor Back-end .NET · ASP.NET Core · MySQL · SQL Server · Entity Framework Core · MVC · SOLID**  
 Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN — Brasil 🇧🇷
 
 [![LinkedIn](https://shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hilton-camara-developer)
