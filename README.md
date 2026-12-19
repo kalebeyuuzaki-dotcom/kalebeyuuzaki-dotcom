@@ -11,7 +11,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 [![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom?tab=repositories)
 ![Aberto a Oportunidades](https://shields.io/badge/ABERTO%20A%20OPORTUNIDADES-2EA043?style=for-the-badge)
 
-<br/>
+<br />
 
 ### 🧑‍💻 Sobre mim
 
@@ -20,7 +20,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 * 🎯 Aberto a estágio e vagas júnior Full Stack ou Back-End
 * 💬 Contato pelo [LinkedIn](https://linkedin.com/in/hilton-camara-developer)
 
-<br/>
+<br />
 
 ### Tecnologias que uso hoje
 
@@ -46,14 +46,12 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 ![API RESTful](https://shields.io/badge/API%20RESTFUL-007ACC?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Reforma Tributária](https://shields.io/badge/REFORMA%20TRIBUTÁRIA-009C3B?style=for-the-badge)
 
-<br/>
+<br />
 
 ### O que estou construindo
 
 ⚡ **[Calculadora RTC](https://github.com/kalebeyuuzaki-dotcom/calculadora-rtc-dotnet)** · ![status](https://shields.io/badge/status-em%20desenvolvimento-orange?style=flat)  
 Projeto em **C# e .NET** inspirado na Calculadora da Reforma Tributária da Receita Federal, aplicando regras de cálculo de Imposto Seletivo (IS), CBS e IBS em memória, com foco em arquitetura limpa, precisão decimal e testes unitários.
-
----
 
 <div align="center">
 
