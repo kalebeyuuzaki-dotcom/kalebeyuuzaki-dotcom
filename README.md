@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá 👋, eu sou o Hilton Camâra
+# Olá 👋, eu sou o Hilton Câmara
 
 **Desenvolvedor Back-end .NET · ASP.NET Core · SQL Server · MVC · SOLID**  
 Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN — Brasil 🇧🇷
