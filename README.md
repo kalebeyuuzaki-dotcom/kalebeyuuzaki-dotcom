@@ -11,16 +11,16 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 [![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom?tab=repositories)
 ![Aberto a Oportunidades](https://shields.io/badge/ABERTO%20A%20OPORTUNIDADES-2EA043?style=for-the-badge)
 
-</div>
+---
 
-# 🧑‍💻 Sobre mim
+### 🧑‍💻 Sobre mim
 
 * 🔭 Construindo a **Calculadora RTC DOTNET**, um motor de cálculo em C# baseado no repositório oficial da Receita Federal
 * 📚 Estudando o novo regime da reforma tributária, testes unitários com xUNit e API RESTFul 
 * 🎯 Aberto a estágio e vagas júnior Full Stack ou Back-End
 * 💬 Contato pelo [LinkedIn](https://linkedin.com/in/hilton-camara-developer)
 
-<br/>
+---
 
 ### Tecnologias que uso hoje
 
@@ -46,7 +46,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 ![API RESTful](https://shields.io/badge/API%20RESTFUL-007ACC?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Reforma Tributária](https://shields.io/badge/REFORMA%20TRIBUTÁRIA-009C3B?style=for-the-badge)
 
-<br/>
+---
 
 ### O que estou construindo
 
