@@ -1,54 +1,42 @@
 <div align="center">
 
-# Olá 👋, eu sou o Hilton
+# Olá 👋, eu sou o Hilton Camâra
 
-**Desenvolvedor Back-end | C# • ASP.NET Core • SQL Server • MySQL • Segurança da Informação**
-Estudante do 1º período de Análise e Desenvolvimento de Sistemas • Natal, RN — Brasil 🇧🇷
+**Desenvolvedor Back-end .NET · ASP.NET Core · SQL Server · MVC · SOLID**  
+Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN — Brasil 🇧🇷
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Repositórios](https://shields.io)](https://github.com)
-[![Aberto a Oportunidades](https://shields.io)](https://linkedin.com)
+<br/>
+
+[![LinkedIn](https://shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/hilton-camara-developer)
+[![Repositórios](https://shields.io/badge/REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalebeyuuzaki-dotcom)
+![Aberto a Oportunidades](https://shields.io/badge/ABERTO%20A%20OPORTUNIDADES-2EA043?style=for-the-badge)
 
 </div>
 
----
+<br/>
 
-### 👨‍💻 Sobre mim
+### 🧑‍💻 Sobre mim
 
-* 🔭 Desenvolvendo o **[Authentication System](https://github.com)**, uma aplicação web em ASP.NET Core MVC (.NET 10) focada em defesa cibernética, Rate Limiting em camadas e autenticação multifator (MFA)
-* 📚 Estudando arquitetura de software, modelagem de bancos de dados relacionais e boas práticas de Clean Code e SOLID
-* 🎯 Aberto a **estágio e vagas júnior** em desenvolvimento Back-end ou Full Stack
-* 💬 Contato pelo [LinkedIn](https://linkedin.com) ou e-mail: `kalebeyuuzaki@gmail.com`
+* 🔭 Construindo a **Calculadora RTC DOTNET**, um motor de cálculo em C# baseado no repositório oficial da Receita Federal
+* 📚 Estudando o novo regime da reforma tributária, testes unitários com xUNit e API RESTFul 
+* 🎯 Aberto a estágio e vagas júnior Full Stack ou Back-End
+* 💬 Contato pelo [LinkedIn](https://linkedin.com/hilton-camara-developer)
 
----
+<br/>
 
 ### 🛠️ Tecnologias que uso hoje
 
 **Back-end**
 
-![C#](https://shields.io)
-![.NET](https://shields.io)
-![ASP.NET Core](https://shields.io)
-![Entity Framework](https://shields.io)
-![PHP](https://shields.io)
-![Laravel](https://shields.io)
-![Java](https://shields.io)
-
-**Banco de Dados**
-
-![SQL Server](https://shields.io)
-![MySQL](https://shields.io)
+![C#](https://shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Front-end**
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Bootstrap](https://shields.io)
-
-**Ferramentas & DevOps**
-
-![Docker](https://shields.io)
-![Git](https://shields.io)
-![GitHub Actions](https://shields.io)
-![Linux](https://shields.io)
+![HTML5](https://shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
