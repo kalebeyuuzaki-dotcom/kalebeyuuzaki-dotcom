@@ -43,16 +43,16 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 
 ### 🌱 Estudando agora
 
-![Testes Unitários](/badge/TESTES%20UNITÁRIOS-2EA043?style=for-the-badge)
-![xUnit](/badge/XUNIT-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![API RESTful](/badge/API%20RESTFUL-007ACC?style=for-the-badge&logo=openapiinitiative&logoColor=white)
-![Reforma Tributária](/badge/REFORMA%20TRIBUTÁRIA-009C3B?style=for-the-badge)
+![Testes Unitários](https://shields.io/badge/TESTES%20UNITÁRIOS-2EA043?style=for-the-badge)
+![xUnit](https://shields.io/badge/XUNIT-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![API RESTful](https://shields.io/badge/API%20RESTFUL-007ACC?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![Reforma Tributária](https://shields.io/badge/REFORMA%20TRIBUTÁRIA-009C3B?style=for-the-badge)
 
 <br/>
 
 ### 🚀 O que estou construindo
 
-⚡ **[Calculadora RTC](https://github.com)** · ![status](/badge/status-em%20desenvolvimento-orange?style=flat)  
+⚡ **[Calculadora RTC](https://github.com/kalebeyuuzaki-dotcom/calculadora-rtc-dotnet)** · ![status](/badge/status-em%20desenvolvimento-orange?style=flat)  
 Projeto em **C# e .NET** inspirado na Calculadora da Reforma Tributária da Receita Federal, aplicando regras de cálculo de Imposto Seletivo (IS), CBS e IBS em memória, com foco em arquitetura limpa, precisão decimal e testes unitários.
 
 ---
