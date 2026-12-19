@@ -24,7 +24,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 
 <br/>
 
-### 🛠️ Tecnologias que uso hoje
+### Tecnologias que uso hoje
 
 **Back-end**
 
@@ -41,7 +41,7 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 ![CSS3](https://shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🌱 Estudando agora
+### Estudando agora
 
 ![Testes Unitários](https://shields.io/badge/TESTES%20UNITÁRIOS-2EA043?style=for-the-badge)
 ![xUnit](https://shields.io/badge/XUNIT-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -50,15 +50,15 @@ Estudante do 2º período de Análise e Desenvolvimento de Sistemas · Natal, RN
 
 <br/>
 
-### 🚀 O que estou construindo
+### O que estou construindo
 
-⚡ **[Calculadora RTC](https://github.com/kalebeyuuzaki-dotcom/calculadora-rtc-dotnet)** · ![status](/badge/status-em%20desenvolvimento-orange?style=flat)  
+⚡ **[Calculadora RTC](https://github.com/kalebeyuuzaki-dotcom/calculadora-rtc-dotnet)** · ![status](https://shields.io/badge/status-em%20desenvolvimento-orange?style=flat)  
 Projeto em **C# e .NET** inspirado na Calculadora da Reforma Tributária da Receita Federal, aplicando regras de cálculo de Imposto Seletivo (IS), CBS e IBS em memória, com foco em arquitetura limpa, precisão decimal e testes unitários.
 
 ---
 
 <div align="center">
 
-*Construindo software confiável, um commit por vez.*
+*Seguindo em frente, sempre buscando aprender mais.*
 
 </div>
